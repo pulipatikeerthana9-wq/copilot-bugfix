@@ -1,3 +1,5 @@
+Repo for my GitHub Copilot CLI Challenge project: `copilot-bugfix`.
+
 # 🤖 copilot-bugfix
 
 [![CI](https://github.com/pulipatikeerthana9-wq/codebase-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/pulipatikeerthana9-wq/codebase-guide/actions/workflows/ci.yml)
@@ -352,5 +354,6 @@ Powered by:
 
 ---
 
-**Made with ❤️ and 🤖 AI**#   c o p i l o t - b u g f i x  
+**Made with ❤️ and 🤖 AI**#   c o p i l o t - b u g f i x 
+ 
  
