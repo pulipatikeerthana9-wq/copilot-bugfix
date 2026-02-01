@@ -1,0 +1,5 @@
+# Require reviews for all changes to src/ and test/
+# Update the lines below to your org/team or specific users
+/src/ @your-org/maintainers
+/test/ @your-org/maintainers
+README.md @your-org/docs
